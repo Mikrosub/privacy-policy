@@ -1,1 +1,58 @@
-
+{
+  "VersionGroups": {
+    "GroupA": [
+      {
+        "softwareVersion": "v.1.2.0",
+        "assetsFileLink": "https://raw.githubusercontent.com/Mikrosub/privacy-policy/main/firmware/assets/assets_V1.1.4.bin",
+        "firmwareFileLink" : "https://raw.githubusercontent.com/Mikrosub/privacy-policy/main/firmware/firmwares/firmware_V1.1.4.bin"
+      },
+      {
+        "softwareVersion": "v.1.2.0",
+        "assetsFileLink": "https://raw.githubusercontent.com/Mikrosub/privacy-policy/main/firmware/assets/assets_V1.1.5.bin",
+        "firmwareFileLink" : "https://raw.githubusercontent.com/Mikrosub/privacy-policy/main/firmware/firmwares/firmware_V1.1.5.bin"
+      }
+      ],
+    "GroupB": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink" : null
+      }
+      ],      
+    "GroupC": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink" : null
+      }
+      ],
+    "GroupD": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink" : null
+      }
+      ],
+    "GroupE": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink" : null
+      }
+      ],
+    "GroupF": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink" : null
+      }
+      ],
+    "GroupG": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink" : null
+      }
+      ]
+  }
+}
